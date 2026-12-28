@@ -1,7 +1,7 @@
 # Assignment 01: Android App Versioning, Signed Builds, and Google Play Publishing
 
-**Name:** m umair saqib\
-**Reg No:** 242201045\
+**Name:** musaib ahmed\
+**Reg No:** 242201022\
 **Class:** bscs 5\
 **Section:** A
 
