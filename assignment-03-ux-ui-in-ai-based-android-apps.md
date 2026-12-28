@@ -1,7 +1,7 @@
 # Assignment No. 3: Understanding and Applying UX/UI in AI-Based Android Apps
 
-**Name:** m umair saqib\
-**Reg No:** 242201045\
+**Name:** Musaib ahmed\
+**Reg No:** 242201022\
 **Class:** bscs 5\
 **Section:** A
 
