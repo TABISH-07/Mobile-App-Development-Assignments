@@ -1,7 +1,7 @@
 # Open Ended Android App Development Lab
 
-**Name:** m umair saqib\
-**Reg No:** 242201045\
+**Name:** Musaib ahmed\
+**Reg No:** 242201022\
 **Class:** bscs 5\
 **Section:** A
 
