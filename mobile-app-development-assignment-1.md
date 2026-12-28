@@ -1,7 +1,7 @@
 # Mobile App Development Theory — Assignment No 1
 
-**Name:** m umair saqib\
-**Reg No:** 242201045\
+**Name:** Musaib Ahmed\
+**Reg No:** 242201022\
 **Class:** bscs 5\
 **Section:** A
 
